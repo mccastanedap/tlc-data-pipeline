@@ -1,0 +1,28 @@
+# Variables de entorno y credenciales
+.env
+.env.local
+*.pem
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
